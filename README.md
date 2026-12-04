@@ -3,11 +3,13 @@
 Spring AI Agent is an incubating dedicated agentic abstraction for [Spring AI](https://github.com/spring-projects/spring-ai).
 It provides agents that compose other agents, graph-based workflows, execution contexts carrying conversation messages, and cross-cutting features like durability and conversation management.
 
-See [DESIGN.md](DESIGN.md) for an overview of the design and of the features supported.
+See [the announcement blog post](https://spring.io/blog/2026/12/03/spring-ai-agent-announcement) for an overview of Spring AI Agent and [DESIGN.md](DESIGN.md) for more detailson the design and of the features supported.
 
 ## Getting started
 
-To get started, add the `spring-ai-agent` dependency to your Spring AI 2.1 project.
+The easiest way to get starter is via [start.spring.io](https://start.spring.io/#!jvmVersion=25&dependencies=spring-ai-agent).
+
+Otherwise to get started, add the `spring-ai-agent` dependency to your Spring AI 2.1 project.
 
 With Maven, in `pom.xml`:
 
